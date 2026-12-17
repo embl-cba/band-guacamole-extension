@@ -33,13 +33,3 @@ The BAND deployment ([embl-cba/band](https://github.com/embl-cba/band), role
 `eosc_vd_portal`) installs the jar from this repository's release and gson
 from Maven Central.
 
-## History
-
-1.6.1: the cookie is checked (see above); a separate connection per cookie
-(1.6.0 shared one, so a desktop and a terminal opened within the same minute
-mixed their settings); gson 2.4 → 2.14.0; the jar no longer bundles the
-Guacamole and servlet libraries (it never used them); renamed from
-`massive-guacamole-remote` (package `org.embl.band.guacamole.auth`).
-
-1.6.0 and earlier: `massive-guacamole-remote`, from MASSIVE's Strudel Web
-(Monash University), ported to Guacamole 1.x at EMBL.
